@@ -314529,7 +314529,7 @@ _:b0_n3-29739 vann:usageNote "Vermijdt fouten tgv het opsplitsen ve adres in zij
     rdfs:label "volledig adres"@nl;
     rdfs:seeAlso <https://data.vlaanderen.be/doc/implementatiemodel/cultureel-erfgoed-basisregistratie/ontwerpstandaard/2025-01-20#Adresvoorstelling.VolledigAdres>;
     shacl:datatype rdf:langString;
-    shacl:description "Het complete adres in é��n string, al dan niet geformatteerd."@nl;
+    shacl:description "Het complete adres in één string, al dan niet geformatteerd."@nl;
     shacl:maxCount "1";
     shacl:name "volledig adres"@nl;
     shacl:path locn:fullAddress.
